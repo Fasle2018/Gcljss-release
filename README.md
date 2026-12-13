@@ -6,14 +6,14 @@
 
 ## 立即下载最新版
 
-[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.0.99.0.exe)
+[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.0.0.exe)
 [![最新版本](https://img.shields.io/github/v/release/Fasle2018/Gcljss-release?label=最新版本)](https://github.com/Fasle2018/Gcljss-release/releases/latest)
 [![下载总量](https://img.shields.io/github/downloads/Fasle2018/Gcljss-release/total?label=下载总量)](https://github.com/Fasle2018/Gcljss-release/releases)
 
 > 上面第一个链接使用 GitHub 的 `releases/latest/download/<文件名>` 稳定地址，**永远指向最新正式版安装包**，无需记住版本号。版本徽章与会自动更新，无需手动维护。
 
-- 安装包文件名：`Gcljss_Setup_3.0.99.0.exe`（约 68 MB，单文件安装包）
-- 版本：**3.0.99.0**（当前最新正式版）
+- 安装包文件名：`Gcljss_Setup_3.1.0.0.exe`（约 68 MB，单文件安装包）
+- 版本：**3.1.0.0**（当前最新正式版）
 - 下载：点击上方按钮，或访问 [Releases 页面](https://github.com/Fasle2018/Gcljss-release/releases)
 - **自动下载页**：[https://fasle2018.github.io/Gcljss-release/](https://fasle2018.github.io/Gcljss-release/)（GitHub Pages 着陆页，自动读取最新版本并提供一键下载）
 
@@ -44,7 +44,16 @@
 
 ## 版本历史（近期）
 
-### 3.0.99.0（当前最新）
+### 3.1.0.0（当前最新）
+
+- **新增「回路解析」CAD 命令（本版核心）**：功能区「查询 → 获取文本」新增「回路解析」，可框选回路编号、电缆/配管标注和末端负荷，自动识别线缆、配管、敷设及关联关系；单回路和配电箱系统图批量回路均可解析。
+- **批量回路与性能优化**：按纵向位置切分 WP1/WP2 等回路行，逐行独立解析；增加解析缓存、非文字实体快速跳过和批量输入优化，缓解大批量框选卡顿。
+- **写入 Excel 计算书**：固定 B 列系统、C 列项目名称及规格，不写 A/E 列；插入整行避免分级显示错位；当前行为空时复用当前行，写入后活动单元格移到末行下一行。
+- **可靠性保护**：Excel 单元格编辑状态、非计算书工作表、Excel 忙/COM 异常均提示且不写入；批量写入改为整块 B:C 范围写值，插入期间抑制事件，Excel 侧自动刷新表格包装和 F 列/序号。
+- **细节修正**：关联文本改为 `WS1至1~5层水井照明`，`~` 不再丢失；新增「文字合并间距系数」设置（默认 2.0，范围 1.2~3.0）。
+- 其余功能与 3.0.99.0 一致。
+
+### 3.0.99.0（近期）
 
 - **修复多项匹配（EM）在源对象含属性定义时，新块中属性文本消失的问题（本版核心）**：当源对象中包含独立属性定义（屏幕上显示为文字）时，生成的新块此前不显示这些文字。现在新块会包含所有源对象并保持原位显示，源块自身的属性值也完整保留；效果与在 AutoCAD 中 Ctrl+C 复制后 Ctrl+Shift+V 粘贴为块一致。
 - 其余功能与 3.0.98.0 一致。
