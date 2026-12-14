@@ -6,14 +6,14 @@
 
 ## 立即下载最新版
 
-[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.2.0.exe)
+[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.3.0.exe)
 [![最新版本](https://img.shields.io/github/v/release/Fasle2018/Gcljss-release?label=最新版本)](https://github.com/Fasle2018/Gcljss-release/releases/latest)
 [![下载总量](https://img.shields.io/github/downloads/Fasle2018/Gcljss-release/total?label=下载总量)](https://github.com/Fasle2018/Gcljss-release/releases)
 
 > 上面第一个链接使用 GitHub 的 `releases/latest/download/<文件名>` 稳定地址，**永远指向最新正式版安装包**，无需记住版本号。版本徽章与会自动更新，无需手动维护。
 
-- 安装包文件名：`Gcljss_Setup_3.1.2.0.exe`（约 68 MB，单文件安装包）
-- 版本：**3.1.2.0**（当前最新正式版）
+- 安装包文件名：`Gcljss_Setup_3.1.3.0.exe`（约 68 MB，单文件安装包）
+- 版本：**3.1.3.0**（当前最新正式版）
 - 下载：点击上方按钮，或访问 [Releases 页面](https://github.com/Fasle2018/Gcljss-release/releases)
 - **自动下载页**：[https://fasle2018.github.io/Gcljss-release/](https://fasle2018.github.io/Gcljss-release/)（GitHub Pages 着陆页，自动读取最新版本并提供一键下载）
 
@@ -44,7 +44,14 @@
 
 ## 版本历史（近期）
 
-### 3.1.2.0（当前最新）
+### 3.1.3.0（当前最新）
+
+- **修复立管数据输入框“全选后键盘无响应”并支持单击全选（本版核心）**：单击输入框默认全选当前值，可直接重新输入；拖动选部分时保留用户选区，双击选词与 Shift/Ctrl 点击不变。另修复鼠标抬起事件丢失时输入框不接收字符的问题。
+- **修复 Excel 大纲全局热键不触发**：选中多行后松开鼠标不动时 Ctrl+方向键（分级/取消分级）会短暂重试，避免 Excel 拖选忙态或鼠标状态未恢复导致按键被吞；同时修复多 Excel 实例前台判断与单元格编辑态判断。
+- **修复 Excel 快速检索面板/热键宿主抢焦点**：面板仅在单格选区显示，恢复显示不再激活窗体；热键宿主窗体永不激活，隐藏/关闭时归还焦点。
+- 其余功能与 3.1.2.0 一致。
+
+### 3.1.2.0（近期）
 
 - **回路解析写入计算书新增「原始标注串」行（本版核心）**：框选回路标注后，在「系统」行（B 列）下方新增一行原始回路标识（B 列，解析器收到的规范化原文，`×` 统一为 `*`；多组管线时整条一行），再列原有最终产物行（C 列）。例如 `WS1至n~n+4层水井照明` 下方新增 `WDZ-BYJ-3*2.5PC20 CC、WC`，随后是 `PVC管暗配 Φ20`、`管内穿线 WDZ-BYJ-2.5`、`管内穿线 WDZ-BYJ-2.5 预留`、`接线端子 WDZ-BYJ-2.5`，共 6 行。
 - 其余功能与 3.1.1.0 一致。
