@@ -1,4 +1,4 @@
-# 工程量计算书 · 发布版本
+﻿# 工程量计算书 · 发布版本
 
 本仓库（`Fasle2018/Gcljss-release`）仅存放 **工程量计算书** 的正式发布安装包，供用户下载与自动更新。**不含源码**；源码与开发信息请访问主仓库，如需反馈问题请通过 README 底部的联系方式。
 
@@ -6,14 +6,14 @@
 
 ## 立即下载最新版
 
-[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.0.0.exe)
+[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.1.0.exe)
 [![最新版本](https://img.shields.io/github/v/release/Fasle2018/Gcljss-release?label=最新版本)](https://github.com/Fasle2018/Gcljss-release/releases/latest)
 [![下载总量](https://img.shields.io/github/downloads/Fasle2018/Gcljss-release/total?label=下载总量)](https://github.com/Fasle2018/Gcljss-release/releases)
 
 > 上面第一个链接使用 GitHub 的 `releases/latest/download/<文件名>` 稳定地址，**永远指向最新正式版安装包**，无需记住版本号。版本徽章与会自动更新，无需手动维护。
 
-- 安装包文件名：`Gcljss_Setup_3.1.0.0.exe`（约 68 MB，单文件安装包）
-- 版本：**3.1.0.0**（当前最新正式版）
+- 安装包文件名：`Gcljss_Setup_3.1.1.0.exe`（约 68 MB，单文件安装包）
+- 版本：**3.1.1.0**（当前最新正式版）
 - 下载：点击上方按钮，或访问 [Releases 页面](https://github.com/Fasle2018/Gcljss-release/releases)
 - **自动下载页**：[https://fasle2018.github.io/Gcljss-release/](https://fasle2018.github.io/Gcljss-release/)（GitHub Pages 着陆页，自动读取最新版本并提供一键下载）
 
@@ -44,7 +44,14 @@
 
 ## 版本历史（近期）
 
-### 3.1.0.0（当前最新）
+### 3.1.1.0（当前最新）
+
+- **修复 Excel 复制单元格后只能粘贴一次（本版核心）**：3.1.0.0 的整表刷新在粘贴后用 `AutoFill` 填充序号，会清除 Excel 的复制模式，导致第二次 Ctrl+V 无法粘贴。现在复制/剪切状态下改用一次性数组写序号，筛选状态下跳过 `ShowAllData/AutoFilter` 恢复，复制后可连续粘贴多次；粘贴后的序号与工程量列仍照常刷新。
+- **修复非计算表多格粘贴弹「无效索引」**：从计算表复制内容粘贴到普通工作表时，不再触发整表刷新，不再弹出 `无效索引 (0x8002000B / DISP_E_BADINDEX)`；普通工作表自带的表格也不会被误写 F 列/序号。
+- **修复回路解析「多回路并一行」**：框选多个回路时，`WS1/WC1/WC2` 等回路编号不再被误判为技术代号，按实际回路数正确拆行；交叉窗口选入的列标题/配电箱文字不再并入回路行。
+- 其余功能与 3.1.0.0 一致。
+
+### 3.1.0.0（近期）
 
 - **新增「回路解析」CAD 命令（本版核心）**：功能区「查询 → 获取文本」新增「回路解析」，可框选回路编号、电缆/配管标注和末端负荷，自动识别线缆、配管、敷设及关联关系；单回路和配电箱系统图批量回路均可解析。
 - **批量回路与性能优化**：按纵向位置切分 WP1/WP2 等回路行，逐行独立解析；增加解析缓存、非文字实体快速跳过和批量输入优化，缓解大批量框选卡顿。
