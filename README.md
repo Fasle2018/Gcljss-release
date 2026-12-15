@@ -6,14 +6,14 @@
 
 ## 立即下载最新版
 
-[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.3.0.exe)
+[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.3.1.exe)
 [![最新版本](https://img.shields.io/github/v/release/Fasle2018/Gcljss-release?label=最新版本)](https://github.com/Fasle2018/Gcljss-release/releases/latest)
 [![下载总量](https://img.shields.io/github/downloads/Fasle2018/Gcljss-release/total?label=下载总量)](https://github.com/Fasle2018/Gcljss-release/releases)
 
 > 上面第一个链接使用 GitHub 的 `releases/latest/download/<文件名>` 稳定地址，**永远指向最新正式版安装包**，无需记住版本号。版本徽章与会自动更新，无需手动维护。
 
-- 安装包文件名：`Gcljss_Setup_3.1.3.0.exe`（约 68 MB，单文件安装包）
-- 版本：**3.1.3.0**（当前最新正式版）
+- 安装包文件名：`Gcljss_Setup_3.1.3.1.exe`（约 68 MB，单文件安装包）
+- 版本：**3.1.3.1**（当前最新正式版）
 - 下载：点击上方按钮，或访问 [Releases 页面](https://github.com/Fasle2018/Gcljss-release/releases)
 - **自动下载页**：[https://fasle2018.github.io/Gcljss-release/](https://fasle2018.github.io/Gcljss-release/)（GitHub Pages 着陆页，自动读取最新版本并提供一键下载）
 
@@ -44,7 +44,12 @@
 
 ## 版本历史（近期）
 
-### 3.1.3.0（当前最新）
+### 3.1.3.1（当前最新）
+
+- **修复 3.1.3.0 启动后桌面左下角出现空白长条（本版核心）**：该长条是 Excel 全局热键宿主窗口在最小化状态下的系统绘制，不是测试残留；已改为离屏、全透明、正常窗口状态，既不再显示也不影响热键。
+- 其余功能与 3.1.3.0 一致。
+
+### 3.1.3.0（近期）
 
 - **修复立管数据输入框“全选后键盘无响应”并支持单击全选（本版核心）**：单击输入框默认全选当前值，可直接重新输入；拖动选部分时保留用户选区，双击选词与 Shift/Ctrl 点击不变。另修复鼠标抬起事件丢失时输入框不接收字符的问题。
 - **修复 Excel 大纲全局热键不触发**：选中多行后松开鼠标不动时 Ctrl+方向键（分级/取消分级）会短暂重试，避免 Excel 拖选忙态或鼠标状态未恢复导致按键被吞；同时修复多 Excel 实例前台判断与单元格编辑态判断。
