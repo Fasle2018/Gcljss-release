@@ -1,4 +1,4 @@
-﻿# 工程量计算书 · 发布版本
+# 工程量计算书 · 发布版本
 
 本仓库（`Fasle2018/Gcljss-release`）仅存放 **工程量计算书** 的正式发布安装包，供用户下载与自动更新。**不含源码**；源码与开发信息请访问主仓库，如需反馈问题请通过 README 底部的联系方式。
 
@@ -6,14 +6,14 @@
 
 ## 立即下载最新版
 
-[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.4.0.exe)
+[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.5.0.exe)
 [![最新版本](https://img.shields.io/github/v/release/Fasle2018/Gcljss-release?label=最新版本)](https://github.com/Fasle2018/Gcljss-release/releases/latest)
 [![下载总量](https://img.shields.io/github/downloads/Fasle2018/Gcljss-release/total?label=下载总量)](https://github.com/Fasle2018/Gcljss-release/releases)
 
 > 上面第一个链接使用 GitHub 的 `releases/latest/download/<文件名>` 稳定地址，**永远指向最新正式版安装包**，无需记住版本号。版本徽章与会自动更新，无需手动维护。
 
-- 安装包文件名：`Gcljss_Setup_3.1.4.0.exe`（约 68 MB，单文件安装包）
-- 版本：**3.1.4.0**（当前最新正式版）
+- 安装包文件名：`Gcljss_Setup_3.1.5.0.exe`（约 68 MB，单文件安装包）
+- 版本：**3.1.5.0**（当前最新正式版）
 - 下载：点击上方按钮，或访问 [Releases 页面](https://github.com/Fasle2018/Gcljss-release/releases)
 - **自动下载页**：[https://fasle2018.github.io/Gcljss-release/](https://fasle2018.github.io/Gcljss-release/)（GitHub Pages 着陆页，自动读取最新版本并提供一键下载）
 
@@ -44,7 +44,13 @@
 
 ## 版本历史（近期）
 
-### 3.1.4.0（当前最新）
+### 3.1.5.0（当前最新）
+
+- **CAD回路解析升级为V13类型化内核（本版核心）**：重构为独立的类型化解析、规格解释和证据门禁，保留原码表层类型与来源；能识别多位号、数量/名称括号、空格与全角标点、粘连旧写法、混合线型、预分支、低压/高压、配管/管径、敷设与桥架等。CAD选字、单回路和多回路批量解析优先使用V13；V13无法正式签发的旧兼容格式保留受控回退，旧版原本可识别的回路成品零变化。新增超大数值防护，避免解析异常或零截面静默写入。
+- **新增码表编辑器与CAD入口**：CAD功能区“设置 / 码表 / 关于”新增“码表”按钮，可查看、添加、编辑和保存线缆型号、名称前缀、配管材质、敷设方式（明配/暗配）和桥架线槽规则；支持恢复默认并自动备份、非法规则拦截及保存/放弃/混合关闭确认。Excel功能区旧码表入口暂时隐藏。
+- **相关修正**：保留并改善 `WDZCN` 前缀识别；`DG` 配管显示文本调整为 `DG管`。
+
+### 3.1.4.0（近期）
 
 - **修复部分电脑上消息框按钮错位、重叠（本版核心）**：此前部分电脑的消息框按钮会显示到左上角并相互重叠；现在按钮改由 DevExpress 官方模板机制统一排版，保留原有中文文案（确定/取消/是/否/中止/重试/忽略）与外观，按钮正常横排居中显示，点击、Enter 默认按钮与 Esc 行为保持不变。
 - **启动画面打开即开始运动**：启动页粒子不再等待数秒才飘动，打开后立即开始运动。
