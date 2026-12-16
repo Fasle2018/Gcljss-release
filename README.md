@@ -1,4 +1,4 @@
-# 工程量计算书 · 发布版本
+﻿# 工程量计算书 · 发布版本
 
 本仓库（`Fasle2018/Gcljss-release`）仅存放 **工程量计算书** 的正式发布安装包，供用户下载与自动更新。**不含源码**；源码与开发信息请访问主仓库，如需反馈问题请通过 README 底部的联系方式。
 
@@ -6,14 +6,14 @@
 
 ## 立即下载最新版
 
-[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.3.1.exe)
+[![下载最新版](https://img.shields.io/badge/安装包-最新版-blue)](https://github.com/Fasle2018/Gcljss-release/releases/latest/download/Gcljss_Setup_3.1.4.0.exe)
 [![最新版本](https://img.shields.io/github/v/release/Fasle2018/Gcljss-release?label=最新版本)](https://github.com/Fasle2018/Gcljss-release/releases/latest)
 [![下载总量](https://img.shields.io/github/downloads/Fasle2018/Gcljss-release/total?label=下载总量)](https://github.com/Fasle2018/Gcljss-release/releases)
 
 > 上面第一个链接使用 GitHub 的 `releases/latest/download/<文件名>` 稳定地址，**永远指向最新正式版安装包**，无需记住版本号。版本徽章与会自动更新，无需手动维护。
 
-- 安装包文件名：`Gcljss_Setup_3.1.3.1.exe`（约 68 MB，单文件安装包）
-- 版本：**3.1.3.1**（当前最新正式版）
+- 安装包文件名：`Gcljss_Setup_3.1.4.0.exe`（约 68 MB，单文件安装包）
+- 版本：**3.1.4.0**（当前最新正式版）
 - 下载：点击上方按钮，或访问 [Releases 页面](https://github.com/Fasle2018/Gcljss-release/releases)
 - **自动下载页**：[https://fasle2018.github.io/Gcljss-release/](https://fasle2018.github.io/Gcljss-release/)（GitHub Pages 着陆页，自动读取最新版本并提供一键下载）
 
@@ -44,7 +44,13 @@
 
 ## 版本历史（近期）
 
-### 3.1.3.1（当前最新）
+### 3.1.4.0（当前最新）
+
+- **修复部分电脑上消息框按钮错位、重叠（本版核心）**：此前部分电脑的消息框按钮会显示到左上角并相互重叠；现在按钮改由 DevExpress 官方模板机制统一排版，保留原有中文文案（确定/取消/是/否/中止/重试/忽略）与外观，按钮正常横排居中显示，点击、Enter 默认按钮与 Esc 行为保持不变。
+- **启动画面打开即开始运动**：启动页粒子不再等待数秒才飘动，打开后立即开始运动。
+- 其余功能与 3.1.3.1 一致。
+
+### 3.1.3.1（近期）
 
 - **修复 3.1.3.0 启动后桌面左下角出现空白长条（本版核心）**：该长条是 Excel 全局热键宿主窗口在最小化状态下的系统绘制，不是测试残留；已改为离屏、全透明、正常窗口状态，既不再显示也不影响热键。
 - 其余功能与 3.1.3.0 一致。
